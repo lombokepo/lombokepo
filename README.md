@@ -572,6 +572,7 @@ Arsip Digital & Portofolio Jurnalistik lombokepo di GitHub.
 
 
 
+
 ## 📰 Berita NTB Terbaru
 * [Presiden Prabowo Hadiri Ptbi 2026 Wagub](https://www.lombokepo.site/2026/11/presiden-prabowo-hadiri-ptbi-2026-wagub.html)
 * [Gubernur Ntb Apresiasi Gubernur Cup](https://www.lombokepo.site/2026/11/gubernur-ntb-apresiasi-gubernur-cup.html)
@@ -579,4 +580,4 @@ Arsip Digital & Portofolio Jurnalistik lombokepo di GitHub.
 * [Gubernur Iqbal Pengembangan Panas Bumi](https://www.lombokepo.site/2026/11/gubernur-iqbal-pengembangan-panas-bumi.html)
 * [Desa Beraksi Desa Berintegritas](https://www.lombokepo.site/2026/11/desa-beraksi-desa-berintegritas.html)
 
-_Diperbarui otomatis oleh sistem backend Lombokepo pada 09 December 2026_
+_Diperbarui otomatis oleh sistem backend Lombokepo pada 10 December 2026_
